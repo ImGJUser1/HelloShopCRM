@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "स्वागत आहे",
+    "app_name": "हॅलोशॉप CRM",
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "submit": "सबमिट करा",
+    "edit": "संपादन करा",
+    "delete": "हटवा",
+    "search": "शोधा",
+    "back": "मागे",
+    "loading": "लोड होत आहे...",
+    "error": "काहीतरी चूक झालं",
+    "success": "यशस्वी",
+    "no_data": "डेटा नाही",
+    "confirm": "पुष्टी करा",
+    "language": "भाषा",
+    "select_language": "भाषा निवडा",
+    "add_customer": "ग्राहक जोडा",
+    "customer_name": "ग्राहकाचे नाव",
+    "customer_phone": "फोन नंबर",
+    "customer_tags": "टॅग",
+    "customer_list": "ग्राहक यादी",
+    "filter_customers": "ग्राहक फिल्टर करा",
+    "search_customers": "ग्राहक शोधा",
+    "bulk_actions": "मोठ्या प्रमाणात कृती",
+    "import_csv": "CSV आयात करा",
+    "customer_added": {
+      "one": "{{count}} ग्राहक यशस्वीरित्या जोडला गेला",
+      "other": "{{count}} ग्राहक यशस्वीरित्या जोडले गेले"
+    },
+    "customer_updated": "ग्राहक यशस्वीरित्या अपडेट केला गेला",
+    "customer_deleted": "ग्राहक हटवला गेला",
+    "create_campaign": "मोहीम तयार करा",
+    "campaign_name": "मोहिमेचे नाव",
+    "select_template": "टेम्पलेट निवडा",
+    "customer_segment": "ग्राहक विभाग",
+    "all_customers": "सर्व ग्राहक",
+    "select_product": "उत्पादन निवडा",
+    "product_name": "उत्पादनाचे नाव",
+    "product_amount": "रक्कम",
+    "schedule_campaign": "मोहीम शेड्यूल करा",
+    "send_now": "आता पाठवा",
+    "preview_message": "संदेश पूर्वावलोकन",
+    "campaign_sent": {
+      "one": "{{count}} मोहीम यशस्वीरित्या पाठवली गेली",
+      "other": "{{count}} मोहिमा यशस्वीरित्या पाठवल्या गेल्या"
+    },
+    "send_payment": "पेमेंट लिंक पाठवा",
+    "payment_amount": "पेमेंट रक्कम",
+    "order_id": "ऑर्डर आयडी",
+    "items": "आयटम",
+    "generate_payment_link": "पेमेंट लिंक तयार करा",
+    "payment_link_sent": "पेमेंट लिंक यशस्वीरित्या पाठवली गेली",
+    "payment_completed": "पेमेंट यशस्वीरित्या पूर्ण झाले",
+    "payment_failed": "पेमेंट अयशस्वी झाले",
+    "payment_list": "पेमेंट लिंक यादी",
+    "bulk_payment_upload": "मोठ्या प्रमाणात पेमेंट अपलोड",
+    "total_customers": {
+      "one": "एकूण {{count}} ग्राहक",
+      "other": "एकूण {{count}} ग्राहक"
+    },
+    "total_revenue": "एकूण महसूल",
+    "payment_success_rate": "पेमेंट यश दर",
+    "message_delivery_rate": "संदेश वितरण दर",
+    "customer_engagement": "ग्राहक सहभाग",
+    "export_data": "डेटा निर्यात करा",
+    "select_date_range": "तारीख श्रेणी निवडा",
+    "today": "आज",
+    "this_week": "या आठवड्यात",
+    "this_month": "या महिन्यात",
+    "dashboard": "डॅशबोर्ड",
+    "quick_actions": "त्वरित कृती",
+    "recent_activity": "अलीकडील क्रियाकलाप",
+    "customers_added": {
+      "one": "{{count}} ग्राहक जोडला गेला",
+      "other": "{{count}} ग्राहक जोडले गेले"
+    },
+    "payments_received": {
+      "one": "{{count}} पेमेंट प्राप्त झाले",
+      "other": "{{count}} पेमेंट्स प्राप्त झाले"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} मोहीम पाठवली गेली",
+      "other": "{{count}} मोहिमा पाठवल्या गेल्या"
+    },
+    "business_profile": "व्यवसाय प्रोफाइल",
+    "business_name": "व्यवसायाचे नाव",
+    "business_phone": "व्यवसाय फोन",
+    "payment_config": "पेमेंट कॉन्फिगरेशन",
+    "upi_id": "UPI आयडी",
+    "save_settings": "सेटिंग्ज जतन करा",
+    "data_management": "डेटा व्यवस्थापन",
+    "clear_data": "डेटा साफ करा",
+    "pwa_settings": "PWA सेटिंग्ज",
+    "install_app": "अ‍ॅप इंस्टॉल करा",
+    "receipt_template": {
+      "greeting": "हाय {{1}},",
+      "message": "ऑर्डर {{2}} साठी ₹{{3}} पेमेंट पावती. धन्यवाद!"
+    },
+    "order_status_template": {
+      "greeting": "हाय {{1}},",
+      "message": "तुमची ऑर्डर {{2}} {{3}} आहे. एकूण: ₹{{4}}",
+      "success": "पेमेंट यशस्वी",
+      "failed": "पेमेंट अयशस्वी"
+    },
+    "error_customer_exists": "ग्राहक आधीच अस्तित्वात आहे",
+    "error_invalid_phone": "अवैध फोन नंबर",
+    "error_campaign_failed": "मोहीम वितरण अयशस्वी झाले",
+    "error_payment_failed": "पेमेंट लिंक पाठवणे अयशस्वी झाले",
+    "error_no_customer": "ग्राहक सापडला नाही",
+    "home": "होम",
+    "customers": "ग्राहक",
+    "campaigns": "मोहिमा",
+    "payments": "पेमेंट्स",
+    "analytics": "विश्लेषण",
+    "settings": "सेटिंग्ज"
+  },
+  "auth": {
+    "title": "व्हॉट्सअॅपशी कनेक्ट करा",
+    "prompt": "हॅलोशॉपमध्ये प्रवेश करण्यासाठी व्हॉट्सअॅप वापरू इच्छिता का?",
+    "error": "व्हॉट्सअॅपशी कनेक्ट करण्यात अयशस्वी. कृपया पुन्हा प्रयत्न करा.",
+    "qr_instructions": "व्हॉट्सअॅप बिझनेस खाते सेट करण्यासाठी हा QR कोड स्कॅन करा.",
+    "qr_alt": "व्हॉट्सअॅप बिझनेस सेटअप QR कोड",
+    "setup_link": "व्हॉट्सअॅप बिझनेस खाते सेट करा",
+    "confirm": "कनेक्ट करा",
+    "cancel": "रद्द करा",
+    "retry": "पुन्हा प्रयत्न करा"
+  },
+  "search": {
+    "placeholder": "ग्राहक, ऑर्डर शोधा..."
+  },
+  "status": {
+    "online": "ऑनलाइन",
+    "offline": "ऑफलाइन"
+  },
+  "voice": {
+    "prompt": "हॅलोशॉपमध्ये प्रवेश करण्यासाठी व्हॉट्सअॅप वापरू इच्छिता का?",
+    "error": "व्हॉइस कमांड ओळखली गेली नाही",
+    "confirm": "होय, कनेक्ट करा",
+    "cancel": "रद्द करा"
+  }
+}

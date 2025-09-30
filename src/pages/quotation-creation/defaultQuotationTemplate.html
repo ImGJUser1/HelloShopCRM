@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>{{type}} - {{customerName}}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 25px;
+            color: #333;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .logo img {
+            max-height: 80px;
+            max-width: 150px;
+            object-fit: contain;
+        }
+        .business-info {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        .document-title {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        section.customer-info {
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+        th, td {
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+        }
+        th {
+            background-color: #f3f3f3;
+            text-align: left;
+        }
+        tfoot td {
+            font-weight: bold;
+            text-align: right;
+        }
+        .payment-link {
+            padding: 10px;
+            background-color: #e6f7ff;
+            border: 1px solid #91d5ff;
+            color: #0050b3;
+            text-align: center;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+        .uploaded-image {
+            margin-top: 20px;
+            text-align: center;
+        }
+        .uploaded-image img {
+            max-width: 100%;
+            max-height: 300px;
+            object-fit: contain;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="business-info">
+            {{#if shopName}}<div><strong>{{shopName}}</strong></div>{{/if}}
+            {{#if businessAddress}}<div>{{businessAddress}}</div>{{/if}}
+            {{#if phoneNumber}}<div>Phone: {{phoneNumber}}</div>{{/if}}
+            {{#if email}}<div>Email: {{email}}</div>{{/if}}
+            {{#if gstNumber}}<div>GSTIN: {{gstNumber}}</div>{{/if}}
+        </div>
+        <div class="logo">
+            {{#if logoUrl}}
+                <img src="{{logoUrl}}" alt="Business Logo" />
+            {{/if}}
+        </div>
+    </header>
+
+    <div class="document-title">{{#ifEquals type "bill"}}Bill{{else}}Quotation{{/ifEquals}}</div>
+
+    <section class="customer-info">
+        <div><strong>To:</strong> {{customerName}}</div>
+        {{#if customerPhone}}<div><strong>Phone:</strong> {{customerPhone}}</div>{{/if}}
+        <div><strong>Date:</strong> {{date}}</div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Description</th>
+                <th style="width: 80px;">Qty</th>
+                <th style="width: 120px;">Price (₹)</th>
+                <th style="width: 120px;">Total (₹)</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each items}}
+                <tr>
+                    <td>{{this.name}}</td>
+                    <td>{{this.description}}</td>
+                    <td style="text-align: center;">{{this.qty}}</td>
+                    <td style="text-align: right;">{{this.price}}</td>
+                    <td style="text-align: right;">{{this.total}}</td>
+                </tr>
+            {{/each}}
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Total Amount</td>
+                <td style="text-align: right;">₹{{totalAmount}}</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    {{#if includePaymentLink}}
+    <div class="payment-link">
+        Pay online: <a href="{{paymentLink}}" target="_blank">{{paymentLink}}</a>
+    </div>
+    {{/if}}
+
+    {{#if uploadedImage}}
+    <div class="uploaded-image">
+        <strong>Uploaded Bill Image:</strong><br />
+        <img src="{{uploadedImage}}" alt="Uploaded Bill" />
+    </div>
+    {{/if}}
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "خوش آمدید",
+    "app_name": "ہیلوشاپ CRM",
+    "save": "محفوظ کریں",
+    "cancel": "منسوخ کریں",
+    "submit": "جمع کروائیں",
+    "edit": "ترمیم کریں",
+    "delete": "حذف کریں",
+    "search": "تلاش کریں",
+    "back": "واپس",
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "کچھ غلط ہو گیا",
+    "success": "کامیابی",
+    "no_data": "کوئی ڈیٹا نہیں",
+    "confirm": "تصدیق کریں",
+    "language": "زبان",
+    "select_language": "زبان منتخب کریں",
+    "add_customer": "صارف شامل کریں",
+    "customer_name": "صارف کا نام",
+    "customer_phone": "فون نمبر",
+    "customer_tags": "ٹیگز",
+    "customer_list": "صارفین کی فہرست",
+    "filter_customers": "صارفین کو فلٹر کریں",
+    "search_customers": "صارفین تلاش کریں",
+    "bulk_actions": "بڑے پیمانے پر اقدامات",
+    "import_csv": "CSV درآمد کریں",
+    "customer_added": {
+      "one": "{{count}} صارف کامیابی سے شامل کیا گیا",
+      "other": "{{count}} صارفین کامیابی سے شامل کیے گئے"
+    },
+    "customer_updated": "صارف کامیابی سے اپ ڈیٹ کیا گیا",
+    "customer_deleted": "صارف حذف کر دیا گیا",
+    "create_campaign": "مہم بنائیں",
+    "campaign_name": "مہم کا نام",
+    "select_template": "ٹیمپلیٹ منتخب کریں",
+    "customer_segment": "صارف طبقہ",
+    "all_customers": "تمام صارفین",
+    "select_product": "پروڈکٹ منتخب کریں",
+    "product_name": "پروڈکٹ کا نام",
+    "product_amount": "رقم",
+    "schedule_campaign": "مہم شیڈول کریں",
+    "send_now": "اب بھیجیں",
+    "preview_message": "پیغام کا پیش نظارہ",
+    "campaign_sent": {
+      "one": "{{count}} مہم کامیابی سے بھیجی گئی",
+      "other": "{{count}} مہمات کامیابی سے بھیجی گئیں"
+    },
+    "send_payment": "ادائیگی کا لنک بھیجیں",
+    "payment_amount": "ادائیگی کی رقم",
+    "order_id": "آرڈر آئی ڈی",
+    "items": "آئٹمز",
+    "generate_payment_link": "ادائیگی کا لنک بنائیں",
+    "payment_link_sent": "ادائیگی کا لنک کامیابی سے بھیجا گیا",
+    "payment_completed": "ادائیگی کامیابی سے مکمل ہوئی",
+    "payment_failed": "ادائیگی ناکام ہوئی",
+    "payment_list": "ادائیگی کے لنکس کی فہرست",
+    "bulk_payment_upload": "بڑے پیمانے پر ادائیگی اپ لوڈ",
+    "total_customers": {
+      "one": "کل {{count}} صارف",
+      "other": "کل {{count}} صارفین"
+    },
+    "total_revenue": "کل آمدنی",
+    "payment_success_rate": "ادائیگی کی کامیابی کی شرح",
+    "message_delivery_rate": "پیغام کی ترسیل کی شرح",
+    "customer_engagement": "صارف کی شمولیت",
+    "export_data": "ڈیٹا برآمد کریں",
+    "select_date_range": "تاریخ کی حد منتخب کریں",
+    "today": "آج",
+    "this_week": "اس ہفتے",
+    "this_month": "اس مہینے",
+    "dashboard": "ڈیش بورڈ",
+    "quick_actions": "فوری اقدامات",
+    "recent_activity": "حالیہ سرگرمی",
+    "customers_added": {
+      "one": "{{count}} صارف شامل کیا گیا",
+      "other": "{{count}} صارفین شامل کیے گئے"
+    },
+    "payments_received": {
+      "one": "{{count}} ادائیگی وصول ہوئی",
+      "other": "{{count}} ادائیگیاں وصول ہوئیں"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} مہم بھیجی گئی",
+      "other": "{{count}} مہمات بھیجی گئیں"
+    },
+    "business_profile": "کاروباری پروفائل",
+    "business_name": "کاروبار کا نام",
+    "business_phone": "کاروباری فون",
+    "payment_config": "ادائیگی کی ترتیب",
+    "upi_id": "UPI آئی ڈی",
+    "save_settings": "ترتیبات محفوظ کریں",
+    "data_management": "ڈیٹا مینجمنٹ",
+    "clear_data": "ڈیٹا صاف کریں",
+    "pwa_settings": "PWA ترتیبات",
+    "install_app": "ایپ انسٹال کریں",
+    "receipt_template": {
+      "greeting": "ہائے {{1}},",
+      "message": "آرڈر {{2}} کے لیے ₹{{3}} کی ادائیگی کی رسید۔ شکریہ!"
+    },
+    "order_status_template": {
+      "greeting": "ہائے {{1}},",
+      "message": "آپ کا آرڈر {{2}} {{3}} ہے۔ کل: ₹{{4}}",
+      "success": "ادائیگی کامیاب",
+      "failed": "ادائیگی ناکام"
+    },
+    "error_customer_exists": "صارف پہلے سے موجود ہے",
+    "error_invalid_phone": "غلط فون نمبر",
+    "error_campaign_failed": "مہم کی ترسیل ناکام ہوئی",
+    "error_payment_failed": "ادائیگی کا لنک بھیجنے میں ناکامی",
+    "error_no_customer": "صارف نہیں ملا",
+    "home": "ہوم",
+    "customers": "صارفین",
+    "campaigns": "مہمات",
+    "payments": "ادائیگیاں",
+    "analytics": "تجزیات",
+    "settings": "ترتیبات"
+  },
+  "auth": {
+    "title": "واٹس ایپ سے رابطہ کریں",
+    "prompt": "کیا آپ ہیلوشاپ تک رسائی کے لیے واٹس ایپ استعمال کرنا چاہتے ہیں؟",
+    "error": "واٹس ایپ سے رابطہ کرنے میں ناکامی۔ براہ کرم دوبارہ کوشش کریں۔",
+    "qr_instructions": "واٹس ایپ بزنس اکاؤنٹ سیٹ اپ کرنے کے لیے اس QR کوڈ کو اسکین کریں۔",
+    "qr_alt": "واٹس ایپ بزنس سیٹ اپ QR کوڈ",
+    "setup_link": "واٹس ایپ بزنس اکاؤنٹ سیٹ اپ کریں",
+    "confirm": "رابطہ کریں",
+    "cancel": "منسوخ کریں",
+    "retry": "دوبارہ کوشش کریں"
+  },
+  "search": {
+    "placeholder": "صارفین، آرڈرز تلاش کریں..."
+  },
+  "status": {
+    "online": "آن لائن",
+    "offline": "آف لائن"
+  },
+  "voice": {
+    "prompt": "کیا آپ ہیلوشاپ تک رسائی کے لیے واٹس ایپ استعمال کرنا چاہتے ہیں؟",
+    "error": "صوتی کمانڈ کی شناخت نہیں ہوئی",
+    "confirm": "ہاں، رابطہ کریں",
+    "cancel": "منسوخ کریں"
+  }
+}

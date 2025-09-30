@@ -1,0 +1,81 @@
+{
+  "name": "helloshop-desktop",
+  "version": "1.0.0",
+  "main": "main.js",
+  "private": true,
+  "description": "A CRM application for managing quotations and bills",
+  "author": "Your Name <your.email@example.com>",
+  "scripts": {
+    "start": "node backend/server.js & electron .",
+    "react-start": "cd ../ && npm start",
+    "react-build": "cd ../ && vite build --sourcemap && xcopy /E /I /Y build electron-app\\build",
+    "electron-start": "concurrently -k --success first \"npm run react-start\" \"wait-on http://localhost:3000 && npm start\"",
+    "electron-build": "npm run react-build && electron-builder"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "electron": "^38.0.0",
+    "electron-builder": "^26.0.12",
+    "wait-on": "^7.2.0"
+  },
+  "dependencies": {
+    "electron-is-dev": "^3.0.1",
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "compression": "^1.8.1",
+    "express-rate-limit": "^8.0.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2",
+    "node-cron": "^4.2.1",
+    "cors": "^2.8.5",
+    "axios": "^1.7.2",
+    "pouchdb": "^8.0.1",
+    "handlebars": "^4.7.8"
+  },
+  "build": {
+    "appId": "com.example.helloshop",
+    "productName": "HelloShop CRM",
+    "files": [
+      "build/**/*",
+      "main.js",
+      "preload.js",
+      "backend/**/*",
+      "templates/**/*",
+      "node_modules/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "backend",
+        "to": "backend",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "templates",
+        "to": "templates",
+        "filter": ["**/*"]
+      }
+    ],
+    "asarUnpack": [
+      "node_modules/pouchdb/**",
+      "node_modules/leveldown/**",
+      "backend/**/*",
+      "templates/**/*"
+    ],
+    "directories": {
+      "buildResources": "assets"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": "deb",
+      "icon": "assets/icon.png"
+    }
+  }
+}

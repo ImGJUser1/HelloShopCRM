@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "A mobile-first CRM for small Indian shop owners, built with React.js, Tailwind CSS, Node.js, PouchDB, and WhatsApp Business API (including WhatsApp Pay for UPI payments). Runs locally on your device with no cloud setup or authentication, designed for ease of use in villages.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "bull": "^4.8.4",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "crypto-js": "^4.1.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.1",
+    "express-validator": "^7.2.1",
+    "fs.promises": "^0.1.2",
+    "googleapis": "^89.0.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^6.9.1",
+    "pouchdb": "^9.0.0",
+    "qrcode": "^1.5.0",
+    "twilio": "^4.11.0",
+    "dotenv": "^16.0.3",
+    "fs": "0.0.1-security"
+  }
+}

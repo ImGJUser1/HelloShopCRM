@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "ସ୍ଵାଗତ",
+    "app_name": "ହେଲୋଶପ୍ CRM",
+    "save": "ସଂରକ୍ଷଣ କରନ୍ତୁ",
+    "cancel": "ବାତିଲ କରନ୍ତୁ",
+    "submit": "ଦାଖଲ କରନ୍ତୁ",
+    "edit": "ସଂପାଦନ କରନ୍ତୁ",
+    "delete": "ଡିଲିଟ କରନ୍ତୁ",
+    "search": "ଖୋଜନ୍ତୁ",
+    "back": "ପଛକୁ",
+    "loading": "ଲୋଡ୍ ହେଉଛି...",
+    "error": "କିଛି ଭୁଲ ହେଲା",
+    "success": "ସଫଳତା",
+    "no_data": "କୌଣସି ଡାଟା ନାହିଁ",
+    "confirm": "ନିଶ୍ଚିତ କରନ୍ତୁ",
+    "language": "ଭାଷା",
+    "select_language": "ଭାଷା ଚୟନ କରନ୍ତୁ",
+    "add_customer": "ଗ୍ରାହକ ଯୋଗ କରନ୍ତୁ",
+    "customer_name": "ଗ୍ରାହକଙ୍କ ନାମ",
+    "customer_phone": "ଫୋନ ନମ୍ବର",
+    "customer_tags": "ଟ୍ୟାଗ",
+    "customer_list": "ଗ୍ରାହକ ତାଲିକା",
+    "filter_customers": "ଗ୍ରାହକଙ୍କୁ ଫିଲ୍ଟର କରନ୍ତୁ",
+    "search_customers": "ଗ୍ରାହକଙ୍କୁ ଖୋଜନ୍ତୁ",
+    "bulk_actions": "ବହୁଳ କାର୍ଯ୍ୟ",
+    "import_csv": "CSV ଆମଦାନୀ କରନ୍ତୁ",
+    "customer_added": {
+      "one": "{{count}} ଗ୍ରାହକ ସଫଳତାର ସହିତ ଯୋଗ କରାଗଲା",
+      "other": "{{count}} ଗ୍ରାହକ ସଫଳତାର ସହିତ ଯୋଗ କରାଗଲେ"
+    },
+    "customer_updated": "ଗ୍ରାହକ ସଫଳତାର ସହିତ ଅପଡେଟ ହେଲେ",
+    "customer_deleted": "ଗ୍ରାହକ ଡିଲିଟ ହେଲେ",
+    "create_campaign": "ପ୍ରଚାର ସୃଷ୍ଟି କରନ୍ତୁ",
+    "campaign_name": "ପ୍ରଚାରର ନାମ",
+    "select_template": "ଟେମ୍ପଲେଟ ଚୟନ କରନ୍ତୁ",
+    "customer_segment": "ଗ୍ରାହକ ବିଭାଗ",
+    "all_customers": "ସମସ୍ତ ଗ୍ରାହକ",
+    "select_product": "ଉତ୍ପାଦ ଚୟନ କରନ୍ତୁ",
+    "product_name": "ଉତ୍ପାଦର ନାମ",
+    "product_amount": "ପରିମାଣ",
+    "schedule_campaign": "ପ୍ରଚାର ସମୟସୂଚୀ",
+    "send_now": "ଏବେ ପଠାନ୍ତୁ",
+    "preview_message": "ବାର୍ତ୍ତା ପୂର୍ବାବଲୋକନ",
+    "campaign_sent": {
+      "one": "{{count}} ପ୍ରଚାର ସଫଳତାର ସହିତ ପଠାଗଲା",
+      "other": "{{count}} ପ୍ରଚାର ସଫଳତାର ସହିତ ପଠାଗଲେ"
+    },
+    "send_payment": "ପେମେଣ୍ଟ ଲିଙ୍କ ପଠାନ୍ତୁ",
+    "payment_amount": "ପେମେଣ୍ଟ ପରିମାଣ",
+    "order_id": "ଅର୍ଡର ଆଇଡି",
+    "items": "ଆଇଟେମ",
+    "generate_payment_link": "ପେମେଣ୍ଟ ଲିଙ୍କ ତିଆରି କରନ୍ତୁ",
+    "payment_link_sent": "ପେମେଣ୍ଟ ଲିଙ୍କ ସଫଳତାର ସହିତ ପଠାଗଲା",
+    "payment_completed": "ପେମେଣ୍ଟ ସଫଳତାର ସହିତ ସମ୍ପୂର୍ଣ୍ଣ ହେଲା",
+    "payment_failed": "ପେମେଣ୍ଟ ବିଫଳ ହେଲା",
+    "payment_list": "ପେମେଣ୍ଟ ଲିଙ୍କ ତାଲିକା",
+    "bulk_payment_upload": "ବହୁଳ ପେମେଣ୍ଟ ଅପଲୋଡ",
+    "total_customers": {
+      "one": "ମୋଟ {{count}} ଗ୍ରାହକ",
+      "other": "ମୋଟ {{count}} ଗ୍ରାହକ"
+    },
+    "total_revenue": "ମୋଟ ରାଜସ୍ଵ",
+    "payment_success_rate": "ପେମେଣ୍ଟ ସଫଳତା ହାର",
+    "message_delivery_rate": "ବାର୍ତ୍ତା ବିତରଣ ହାର",
+    "customer_engagement": "ଗ୍ରାହକ ସମ୍ପୃକ୍ତତା",
+    "export_data": "ଡାଟା ରପ୍ତାନୀ କରନ୍ତୁ",
+    "select_date_range": "ତାରିଖ ସୀମା ଚୟନ କରନ୍ତୁ",
+    "today": "ଆଜି",
+    "this_week": "ଏହି ସପ୍ତାହ",
+    "this_month": "ଏହି ମାସ",
+    "dashboard": "ଡାଶବୋର୍ଡ",
+    "quick_actions": "ଦ୍ରୁତ କାର୍ଯ୍ୟ",
+    "recent_activity": "ସାମ୍ପ୍ରତିକ କାର୍ଯ୍ୟକଳାପ",
+    "customers_added": {
+      "one": "{{count}} ଗ୍ରାହକ ଯୋଗ କରାଗଲା",
+      "other": "{{count}} ଗ୍ରାହକ ଯୋଗ କରାଗଲେ"
+    },
+    "payments_received": {
+      "one": "{{count}} ପେମେଣ୍ଟ ପ୍ରାପ୍ତ ହେଲା",
+      "other": "{{count}} ପେମେଣ୍ଟ ପ୍ରାପ୍ତ ହେଲେ"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} ପ୍ରଚାର ପଠାଗଲା",
+      "other": "{{count}} ପ୍ରଚାର ପଠାଗଲେ"
+    },
+    "business_profile": "ବ୍ୟବସାୟ ପ୍ରୋଫାଇଲ",
+    "business_name": "ବ୍ୟବସାୟର ନାମ",
+    "business_phone": "ବ୍ୟବସାୟ ଫୋନ",
+    "payment_config": "ପେମେଣ୍ଟ କନଫିଗରେସନ",
+    "upi_id": "UPI ଆଇଡି",
+    "save_settings": "ସେଟିଂସ ସଂରକ୍ଷଣ କରନ୍ତୁ",
+    "data_management": "ଡାଟା ପରିଚାଳନା",
+    "clear_data": "ଡାଟା ସଫା କରନ୍ତୁ",
+    "pwa_settings": "PWA ସେଟିଂସ",
+    "install_app": "ଆପ୍ ଇନଷ୍ଟଲ କରନ୍ତୁ",
+    "receipt_template": {
+      "greeting": "ହାଏ {{1}},",
+      "message": "ଅର୍ଡର {{2}} ପାଇଁ ₹{{3}} ପେମେଣ୍ଟ ରସିଦ। ଧନ୍ୟବାଦ!"
+    },
+    "order_status_template": {
+      "greeting": "ହାଏ {{1}},",
+      "message": "ଆପଣଙ୍କ ଅର୍ଡର {{2}} {{3}} ଅଛି। ମୋଟ: ₹{{4}}",
+      "success": "ପେମେଣ୍ଟ ସଫଳ",
+      "failed": "ପେମେଣ୍ଟ ବିଫଳ"
+    },
+    "error_customer_exists": "ଗ୍ରାହକ ପୂର୍ବରୁ ଅଛନ୍ତି",
+    "error_invalid_phone": "ଅବୈଧ ଫୋନ ନମ୍ବର",
+    "error_campaign_failed": "ପ୍ରଚାର ବିତରଣ ବିଫଳ ହେଲା",
+    "error_payment_failed": "ପେମେଣ୍ଟ ଲିଙ୍କ ପଠାଇବାରେ ବିଫଳ",
+    "error_no_customer": "ଗ୍ରାହକ ମିଳିଲେ ନାହିଁ",
+    "home": "ହୋମ",
+    "customers": "ଗ୍ରାହକ",
+    "campaigns": "ପ୍ରଚାର",
+    "payments": "ପେମେଣ୍ଟ",
+    "analytics": "ବିଶ୍ଳେଷଣ",
+    "settings": "ସେଟିଂସ"
+  },
+  "auth": {
+    "title": "ହ୍ଵାଟସଆପ ସହିତ ସଂଯୋଗ କରନ୍ତୁ",
+    "prompt": "ହେଲୋଶପ୍ ଆକ୍ସେସ କରିବା ପାଇଁ ହ୍ଵାଟସଆପ ବ୍ୟବହାର କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?",
+    "error": "ହ୍ଵାଟସଆପ ସହିତ ସଂଯୋଗ କରିବାରେ ବିଫଳ। ଦୟାକରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।",
+    "qr_instructions": "ହ୍ଵାଟସଆପ ବିଜନେସ ଆକାଉଣ୍ଟ ସେଟଅପ କରିବା ପାଇଁ ଏହି QR କୋଡକୁ ସ୍କାନ କରନ୍ତୁ।",
+    "qr_alt": "ହ୍ଵାଟସଆପ ବିଜନେସ ସେଟଅପ QR କୋଡ",
+    "setup_link": "ହ୍ଵାଟସଆପ ବିଜନେସ ଆକାଉଣ୍ଟ ସେଟଅପ କରନ୍ତୁ",
+    "confirm": "ସଂଯୋଗ କରନ୍ତୁ",
+    "cancel": "ବାତିଲ କରନ୍ତୁ",
+    "retry": "ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ"
+  },
+  "search": {
+    "placeholder": "ଗ୍ରାହକ, ଅର୍ଡର ଖୋଜନ୍ତୁ..."
+  },
+  "status": {
+    "online": "ଅନଲାଇନ",
+    "offline": "ଅଫଲାଇନ"
+  },
+  "voice": {
+    "prompt": "ହେଲୋଶପ୍ ଆକ୍ସେସ କରିବା ପାଇଁ ହ୍ଵାଟସଆପ ବ୍ୟବହାର କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?",
+    "error": "ଭୟେସ କମାଣ୍ଡ ଚିହ୍ନଟ ହେଲା ନାହିଁ",
+    "confirm": "ହଁ, ସଂଯୋଗ କରନ୍ତୁ",
+    "cancel": "ବାତିଲ କରନ୍ତୁ"
+  }
+}

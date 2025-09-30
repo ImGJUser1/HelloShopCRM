@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "স্বাগতম",
+    "app_name": "হ্যালোশপ CRM",
+    "save": "সংরক্ষণ করুন",
+    "cancel": "বাতিল করুন",
+    "submit": "জমা দিন",
+    "edit": "সম্পাদনা করুন",
+    "delete": "মুছুন",
+    "search": "অনুসন্ধান করুন",
+    "back": "পিছনে",
+    "loading": "লোড হচ্ছে...",
+    "error": "কিছু ভুল হয়েছে",
+    "success": "সাফল্য",
+    "no_data": "কোনো তথ্য নেই",
+    "confirm": "নিশ্চিত করুন",
+    "language": "ভাষা",
+    "select_language": "ভাষা নির্বাচন করুন",
+    "add_customer": "গ্রাহক যোগ করুন",
+    "customer_name": "গ্রাহকের নাম",
+    "customer_phone": "ফোন নম্বর",
+    "customer_tags": "ট্যাগ",
+    "customer_list": "গ্রাহক তালিকা",
+    "filter_customers": "গ্রাহক ফিল্টার করুন",
+    "search_customers": "গ্রাহক অনুসন্ধান করুন",
+    "bulk_actions": "বাল্ক অ্যাকশন",
+    "import_csv": "CSV আমদানি করুন",
+    "customer_added": {
+      "one": "{{count}} গ্রাহক সফলভাবে যোগ করা হয়েছে",
+      "other": "{{count}} গ্রাহক সফলভাবে যোগ করা হয়েছে"
+    },
+    "customer_updated": "গ্রাহক সফলভাবে আপডেট করা হয়েছে",
+    "customer_deleted": "গ্রাহক মুছে ফেলা হয়েছে",
+    "create_campaign": "প্রচারণা তৈরি করুন",
+    "campaign_name": "প্রচারণার নাম",
+    "select_template": "টেমপ্লেট নির্বাচন করুন",
+    "customer_segment": "গ্রাহক বিভাগ",
+    "all_customers": "সমস্ত গ্রাহক",
+    "select_product": "পণ্য নির্বাচন করুন",
+    "product_name": "পণ্যের নাম",
+    "product_amount": "পরিমাণ",
+    "schedule_campaign": "প্রচারণা সময়সূচী",
+    "send_now": "এখন পাঠান",
+    "preview_message": "বার্তা পূর্বরূপ",
+    "campaign_sent": {
+      "one": "{{count}} প্রচারণা সফলভাবে পাঠানো হয়েছে",
+      "other": "{{count}} প্রচারণা সফলভাবে পাঠানো হয়েছে"
+    },
+    "send_payment": "পেমেন্ট লিঙ্ক পাঠান",
+    "payment_amount": "পেমেন্ট পরিমাণ",
+    "order_id": "অর্ডার আইডি",
+    "items": "আইটেম",
+    "generate_payment_link": "পেমেন্ট লিঙ্ক তৈরি করুন",
+    "payment_link_sent": "পেমেন্ট লিঙ্ক সফলভাবে পাঠানো হয়েছে",
+    "payment_completed": "পেমেন্ট সফলভাবে সম্পন্ন হয়েছে",
+    "payment_failed": "পেমেন্ট ব্যর্থ হয়েছে",
+    "payment_list": "পেমেন্ট লিঙ্ক তালিকা",
+    "bulk_payment_upload": "বাল্ক পেমেন্ট আপলোড",
+    "total_customers": {
+      "one": "মোট {{count}} গ্রাহক",
+      "other": "মোট {{count}} গ্রাহক"
+    },
+    "total_revenue": "মোট রাজস্ব",
+    "payment_success_rate": "পেমেন্ট সাফল্যের হার",
+    "message_delivery_rate": "বার্তা বিতরণ হার",
+    "customer_engagement": "গ্রাহক সম্পৃক্ততা",
+    "export_data": "তথ্য রপ্তানি করুন",
+    "select_date_range": "তারিখের সীমা নির্বাচন করুন",
+    "today": "আজ",
+    "this_week": "এই সপ্তাহে",
+    "this_month": "এই মাসে",
+    "dashboard": "ড্যাশবোর্ড",
+    "quick_actions": "দ্রুত ক্রিয়া",
+    "recent_activity": "সাম্প্রতিক কার্যকলাপ",
+    "customers_added": {
+      "one": "{{count}} গ্রাহক যোগ করা হয়েছে",
+      "other": "{{count}} গ্রাহক যোগ করা হয়েছে"
+    },
+    "payments_received": {
+      "one": "{{count}} পেমেন্ট প্রাপ্ত হয়েছে",
+      "other": "{{count}} পেমেন্ট প্রাপ্ত হয়েছে"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} প্রচারণা পাঠানো হয়েছে",
+      "other": "{{count}} প্রচারণা পাঠানো হয়েছে"
+    },
+    "business_profile": "ব্যবসায়িক প্রোফাইল",
+    "business_name": "ব্যবসায়ের নাম",
+    "business_phone": "ব্যবসায়িক ফোন",
+    "payment_config": "পেমেন্ট কনফিগারেশন",
+    "upi_id": "UPI আইডি",
+    "save_settings": "সেটিংস সংরক্ষণ করুন",
+    "data_management": "তথ্য ব্যবস্থাপনা",
+    "clear_data": "তথ্য পরিষ্কার করুন",
+    "pwa_settings": "PWA সেটিংস",
+    "install_app": "অ্যাপ ইনস্টল করুন",
+    "receipt_template": {
+      "greeting": "হাই {{1}},",
+      "message": "অর্ডার {{2}} এর জন্য ₹{{3}} পেমেন্ট রসিদ। ধন্যবাদ!"
+    },
+    "order_status_template": {
+      "greeting": "হাই {{1}},",
+      "message": "আপনার অর্ডার {{2}} {{3}}। মোট: ₹{{4}}",
+      "success": "পেমেন্ট সফল",
+      "failed": "পেমেন্ট ব্যর্থ"
+    },
+    "error_customer_exists": "গ্রাহক ইতিমধ্যে বিদ্যমান",
+    "error_invalid_phone": "অবৈধ ফোন নম্বর",
+    "error_campaign_failed": "প্রচারণা বিতরণ ব্যর্থ হয়েছে",
+    "error_payment_failed": "পেমেন্ট লিঙ্ক পাঠাতে ব্যর্থ হয়েছে",
+    "error_no_customer": "গ্রাহক পাওয়া যায়নি",
+    "home": "হোম",
+    "customers": "গ্রাহক",
+    "campaigns": "প্রচারণা",
+    "payments": "পেমেন্ট",
+    "analytics": "বিশ্লেষণ",
+    "settings": "সেটিংস"
+  },
+  "auth": {
+    "title": "হোয়াটসঅ্যাপের সাথে সংযোগ করুন",
+    "prompt": "আপনি কি হ্যালোশপ অ্যাক্সেস করতে হোয়াটসঅ্যাপ ব্যবহার করতে চান?",
+    "error": "হোয়াটসঅ্যাপের সাথে সংযোগ করতে ব্যর্থ। দয়া করে আবার চেষ্টা করুন।",
+    "qr_instructions": "হোয়াটসঅ্যাপ বিজনেস অ্যাকাউন্ট সেট আপ করতে এই QR কোড স্ক্যান করুন।",
+    "qr_alt": "হোয়াটসঅ্যাপ বিজনেস সেটআপ QR কোড",
+    "setup_link": "হোয়াটসঅ্যাপ বিজনেস অ্যাকাউন্ট সেট আপ করুন",
+    "confirm": "সংযোগ করুন",
+    "cancel": "বাতিল করুন",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "search": {
+    "placeholder": "গ্রাহক, অর্ডার অনুসন্ধান করুন..."
+  },
+  "status": {
+    "online": "অনলাইন",
+    "offline": "অফলাইন"
+  },
+  "voice": {
+    "prompt": "আপনি কি হ্যালোশপ অ্যাক্সেস করতে হোয়াটসঅ্যাপ ব্যবহার করতে চান?",
+    "error": "ভয়েস কমান্ড সনাক্ত করা যায়নি",
+    "confirm": "হ্যাঁ, সংযোগ করুন",
+    "cancel": "বাতিল করুন"
+  }
+}

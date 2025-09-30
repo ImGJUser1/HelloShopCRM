@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "ਸਵਾਗਤ ਹੈ",
+    "app_name": "ਹੈਲੋਸ਼ੌਪ CRM",
+    "save": "ਸੁਰੱਖਿਅਤ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "submit": "ਜਮ੍ਹਾਂ ਕਰੋ",
+    "edit": "ਸੰਪਾਦਨ ਕਰੋ",
+    "delete": "ਹਟਾਓ",
+    "search": "ਖੋਜ",
+    "back": "ਪਿੱਛੇ",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "error": "ਕੁਝ ਗਲਤ ਹੋਇਆ",
+    "success": "ਸਫਲਤਾ",
+    "no_data": "ਕੋਈ ਡਾਟਾ ਨਹੀਂ",
+    "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+    "language": "ਭਾਸ਼ਾ",
+    "select_language": "ਭਾਸ਼ਾ ਚੁਣੋ",
+    "add_customer": "ਗਾਹਕ ਸ਼ਾਮਲ ਕਰੋ",
+    "customer_name": "ਗਾਹਕ ਦਾ ਨਾਮ",
+    "customer_phone": "ਫੋਨ ਨੰਬਰ",
+    "customer_tags": "ਟੈਗ",
+    "customer_list": "ਗਾਹਕ ਸੂਚੀ",
+    "filter_customers": "ਗਾਹਕਾਂ ਨੂੰ ਫਿਲਟਰ ਕਰੋ",
+    "search_customers": "ਗਾਹਕਾਂ ਨੂੰ ਖੋਜੋ",
+    "bulk_actions": "ਬਲਕ ਕਾਰਵਾਈਆਂ",
+    "import_csv": "CSV ਆਯਾਤ ਕਰੋ",
+    "customer_added": {
+      "one": "{{count}} ਗਾਹਕ ਸਫਲਤਾਪੂਰਵਕ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ",
+      "other": "{{count}} ਗਾਹਕ ਸਫਲਤਾਪੂਰਵਕ ਸ਼ਾਮਲ ਕੀਤੇ ਗਏ"
+    },
+    "customer_updated": "ਗਾਹਕ ਸਫਲਤਾਪੂਰਵਕ ਅਪਡੇਟ ਕੀਤਾ ਗਿਆ",
+    "customer_deleted": "ਗਾਹਕ ਹਟਾਇਆ ਗਿਆ",
+    "create_campaign": "ਮੁਹਿੰਮ ਬਣਾਓ",
+    "campaign_name": "ਮੁਹਿੰਮ ਦਾ ਨਾਮ",
+    "select_template": "ਟੈਂਪਲੇਟ ਚੁਣੋ",
+    "customer_segment": "ਗਾਹਕ ਵਰਗ",
+    "all_customers": "ਸਾਰੇ ਗਾਹਕ",
+    "select_product": "ਉਤਪਾਦ ਚੁਣੋ",
+    "product_name": "ਉਤਪਾਦ ਦਾ ਨਾਮ",
+    "product_amount": "ਰਕਮ",
+    "schedule_campaign": "ਮੁਹਿੰਮ ਸਮਾਂ-ਸਾਰਣੀ",
+    "send_now": "ਹੁਣੇ ਭੇਜੋ",
+    "preview_message": "ਸੁਨੇਹਾ ਪੂਰਵਦਰਸ਼ਨ",
+    "campaign_sent": {
+      "one": "{{count}} ਮੁਹਿੰਮ ਸਫਲਤਾਪੂਰਵਕ ਭੇਜੀ ਗਈ",
+      "other": "{{count}} ਮੁਹਿੰਮਾਂ ਸਫਲਤਾਪੂਰਵਕ ਭੇਜੀਆਂ ਗਈਆਂ"
+    },
+    "send_payment": "ਭੁਗਤਾਨ ਲਿੰਕ ਭੇਜੋ",
+    "payment_amount": "ਭੁਗਤਾਨ ਦੀ ਰਕਮ",
+    "order_id": "ਆਰਡਰ ਆਈਡੀ",
+    "items": "ਆਈਟਮਾਂ",
+    "generate_payment_link": "ਭੁਗਤਾਨ ਲਿੰਕ ਤਿਆਰ ਕਰੋ",
+    "payment_link_sent": "ਭੁਗਤਾਨ ਲਿੰਕ ਸਫਲਤਾਪੂਰਵਕ ਭੇਜਿਆ ਗਿਆ",
+    "payment_completed": "ਭੁਗਤਾਨ ਸਫਲਤਾਪੂਰਵਕ ਪੂਰਾ ਹੋਇਆ",
+    "payment_failed": "ਭੁਗਤਾਨ ਅਸਫਲ ਰਿਹਾ",
+    "payment_list": "ਭੁਗਤਾਨ ਲਿੰਕ ਸੂਚੀ",
+    "bulk_payment_upload": "ਬਲਕ ਭੁਗਤਾਨ ਅਪਲੋਡ",
+    "total_customers": {
+      "one": "ਕੁੱਲ {{count}} ਗਾਹਕ",
+      "other": "ਕੁੱਲ {{count}} ਗਾਹਕ"
+    },
+    "total_revenue": "ਕੁੱਲ ਆਮਦਨ",
+    "payment_success_rate": "ਭੁਗਤਾਨ ਸਫਲਤਾ ਦਰ",
+    "message_delivery_rate": "ਸੁਨੇਹਾ ਪਹੁੰਚ ਦਰ",
+    "customer_engagement": "ਗਾਹਕ ਸ਼ਮੂਲੀਅਤ",
+    "export_data": "ਡਾਟਾ ਨਿਰਯਾਤ ਕਰੋ",
+    "select_date_range": "ਤਾਰੀਖ ਸੀਮਾ ਚੁਣੋ",
+    "today": "ਅੱਜ",
+    "this_week": "ਇਸ ਹਫਤੇ",
+    "this_month": "ਇਸ ਮਹੀਨੇ",
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "quick_actions": "ਤੁਰੰਤ ਕਾਰਵਾਈਆਂ",
+    "recent_activity": "ਹਾਲੀਆ ਗਤੀਵਿਧੀ",
+    "customers_added": {
+      "one": "{{count}} ਗਾਹਕ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ",
+      "other": "{{count}} ਗਾਹਕ ਸ਼ਾਮਲ ਕੀਤੇ ਗਏ"
+    },
+    "payments_received": {
+      "one": "{{count}} ਭੁਗਤਾਨ ਪ੍ਰਾਪਤ ਹੋਇਆ",
+      "other": "{{count}} ਭੁਗਤਾਨ ਪ੍ਰਾਪਤ ਹੋਏ"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} ਮੁਹਿੰਮ ਭੇਜੀ ਗਈ",
+      "other": "{{count}} ਮੁਹਿੰਮਾਂ ਭੇਜੀਆਂ ਗਈਆਂ"
+    },
+    "business_profile": "ਵਪਾਰ ਪ੍ਰੋਫਾਈਲ",
+    "business_name": "ਵਪਾਰ ਦਾ ਨਾਮ",
+    "business_phone": "ਵਪਾਰ ਫੋਨ",
+    "payment_config": "ਭੁਗਤਾਨ ਸੰਰਚਨਾ",
+    "upi_id": "UPI ਆਈਡੀ",
+    "save_settings": "ਸੈਟਿੰਗਾਂ ਸੁਰੱਖਿਅਤ ਕਰੋ",
+    "data_management": "ਡਾਟਾ ਪ੍ਰਬੰਧਨ",
+    "clear_data": "ਡਾਟਾ ਸਾਫ਼ ਕਰੋ",
+    "pwa_settings": "PWA ਸੈਟਿੰਗਾਂ",
+    "install_app": "ਐਪ ਇੰਸਟਾਲ ਕਰੋ",
+    "receipt_template": {
+      "greeting": "ਹਾਇ {{1}},",
+      "message": "ਆਰਡਰ {{2}} ਲਈ ₹{{3}} ਦੀ ਭੁਗਤਾਨ ਰਸੀਦ। ਧੰਨਵਾਦ!"
+    },
+    "order_status_template": {
+      "greeting": "ਹਾਇ {{1}},",
+      "message": "ਤੁਹਾਡਾ ਆਰਡਰ {{2}} {{3}} ਹੈ। ਕੁੱਲ: ₹{{4}}",
+      "success": "ਭੁਗਤਾਨ ਸਫਲ",
+      "failed": "ਭੁਗਤਾਨ ਅਸਫਲ"
+    },
+    "error_customer_exists": "ਗਾਹਕ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ",
+    "error_invalid_phone": "ਅਵੈਧ ਫੋਨ ਨੰਬਰ",
+    "error_campaign_failed": "ਮੁਹਿੰਮ ਡਿਲੀਵਰੀ ਅਸਫਲ ਰਹੀ",
+    "error_payment_failed": "ਭੁਗਤਾਨ ਲਿੰਕ ਭੇਜਣ ਵਿੱਚ ਅਸਫਲ",
+    "error_no_customer": "ਗਾਹਕ ਨਹੀਂ ਮਿਲਿਆ",
+    "home": "ਹੋਮ",
+    "customers": "ਗਾਹਕ",
+    "campaigns": "ਮੁਹਿੰਮਾਂ",
+    "payments": "ਭੁਗਤਾਨ",
+    "analytics": "ਵਿਸ਼ਲੇਸ਼ਣ",
+    "settings": "ਸੈਟਿੰਗਾਂ"
+  },
+  "auth": {
+    "title": "ਵਟਸਐਪ ਨਾਲ ਕਨੈਕਟ ਕਰੋ",
+    "prompt": "ਕੀ ਤੁਸੀਂ ਹੈਲੋਸ਼ੌਪ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਵਟਸਐਪ ਵਰਤਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+    "error": "ਵਟਸਐਪ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਵਿੱਚ ਅਸਫਲ। ਕਿਰਪਾ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "qr_instructions": "ਵਟਸਐਪ ਬਿਜ਼ਨਸ ਖਾਤਾ ਸੈੱਟ ਕਰਨ ਲਈ ਇਸ QR ਕੋਡ ਨੂੰ ਸਕੈਨ ਕਰੋ।",
+    "qr_alt": "ਵਟਸਐਪ ਬਿਜ਼ਨਸ ਸੈੱਟਅੱਪ QR ਕੋਡ",
+    "setup_link": "ਵਟਸਐਪ ਬਿਜ਼ਨਸ ਖਾਤਾ ਸੈੱਟ ਕਰੋ",
+    "confirm": "ਕਨੈਕਟ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "retry": "ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
+  },
+  "search": {
+    "placeholder": "ਗਾਹਕ, ਆਰਡਰ ਖੋਜੋ..."
+  },
+  "status": {
+    "online": "ਆਨਲਾਈਨ",
+    "offline": "ਆਫਲਾਈਨ"
+  },
+  "voice": {
+    "prompt": "ਕੀ ਤੁਸੀਂ ਹੈਲੋਸ਼ੌਪ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਵਟਸਐਪ ਵਰਤਣਾ ਚਾਹੁੰਦੇ ਹੋ?",
+    "error": "ਵੌਇਸ ਕਮਾਂਡ ਪਛਾਣੀ ਨਹੀਂ ਗਈ",
+    "confirm": "ਹਾਂ, ਕਨੈਕਟ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ"
+  }
+}

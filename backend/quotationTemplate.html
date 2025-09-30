@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{{type}} - {{customerName}}</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: #333;
+    line-height: 1.5;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+  }
+  .business-info {
+    font-size: 14px;
+  }
+  .business-info p {
+    margin: 2px 0;
+  }
+  .logo img {
+    max-height: 80px;
+    max-width: 160px;
+    object-fit: contain;
+  }
+  h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid #666;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  th {
+    background-color: #f0f0f0;
+  }
+  tfoot td {
+    font-weight: bold;
+  }
+  .payment-link {
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #e0f7fa;
+    border: 1px solid #00acc1;
+    font-size: 14px;
+  }
+  .uploaded-bill {
+    margin-top: 25px;
+    text-align: center;
+  }
+  .uploaded-bill img, .uploaded-bill embed {
+    max-width: 100%;
+    max-height: 300px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="business-info">
+      {{#if businessName}}<p><strong>{{businessName}}</strong></p>{{/if}}
+      {{#if shopName}}<p>{{shopName}}</p>{{/if}}
+      {{#if businessAddress}}<p>{{businessAddress}}</p>{{/if}}
+      {{#if phoneNumber}}<p>Phone: {{phoneNumber}}</p>{{/if}}
+      {{#if email}}<p>Email: {{email}}</p>{{/if}}
+      {{#if gstNumber}}<p>GST: {{gstNumber}}</p>{{/if}}
+    </div>
+    <div class="logo">
+      {{#if shopLogo}}
+        <img src="{{shopLogo}}" alt="Shop Logo" />
+      {{/if}}
+    </div>
+  </header>
+
+  <h1>{{type}}</h1>
+
+  <section>
+    <h2>To: {{customerName}}</h2>
+    {{#if customerPhone}}<p>Phone: {{customerPhone}}</p>{{/if}}
+    <p>Date: {{date}}</p>
+  </section>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Description</th>
+        <th style="width: 80px;">Qty</th>
+        <th style="width: 120px;">Price (₹)</th>
+        <th style="width: 120px;">Total (₹)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each items}}
+      <tr>
+        <td>{{name}}</td>
+        <td>{{description}}</td>
+        <td style="text-align: center;">{{qty}}</td>
+        <td style="text-align: right;">{{price}}</td>
+        <td style="text-align: right;">{{total}}</td>
+      </tr>
+      {{/each}}
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="4">Total Amount</td>
+        <td style="text-align: right;">₹{{totalAmount}}</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  {{#if includePaymentLink}}
+  <div class="payment-link">
+    Pay via this link: <a href="{{paymentLink}}" target="_blank" rel="noopener noreferrer">{{paymentLink}}</a>
+  </div>
+  {{/if}}
+
+  {{#if notes}}
+  <p>Notes: {{notes}}</p>
+  {{/if}}
+
+  {{#if uploadedImageUrl}}
+  <div class="uploaded-bill">
+    <strong>Uploaded Document:</strong><br />
+    {{#if isPdf}}
+      <embed src="{{uploadedImageUrl}}" type="application/pdf" width="100%" height="300px" />
+    {{else}}
+      <img src="{{uploadedImageUrl}}" alt="Uploaded Document" />
+    {{/if}}
+  </div>
+  {{/if}}
+
+  <p>Thank you for your business!</p>
+</body>
+</html>

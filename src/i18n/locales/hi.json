@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "स्वागत है",
+    "app_name": "हैलोशॉप CRM",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "submit": "जमा करें",
+    "edit": "संपादित करें",
+    "delete": "हटाएं",
+    "search": "खोजें",
+    "back": "पीछे",
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हुआ",
+    "success": "सफलता",
+    "no_data": "कोई डेटा नहीं",
+    "confirm": "पुष्टि करें",
+    "language": "भाषा",
+    "select_language": "भाषा चुनें",
+    "add_customer": "ग्राहक जोड़ें",
+    "customer_name": "ग्राहक का नाम",
+    "customer_phone": "फोन नंबर",
+    "customer_tags": "टैग",
+    "customer_list": "ग्राहक सूची",
+    "filter_customers": "ग्राहकों को फ़िल्टर करें",
+    "search_customers": "ग्राहकों को खोजें",
+    "bulk_actions": "थोक कार्रवाइयाँ",
+    "import_csv": "CSV आयात करें",
+    "customer_added": {
+      "one": "{{count}} ग्राहक सफलतापूर्वक जोड़ा गया",
+      "other": "{{count}} ग्राहक सफलतापूर्वक जोड़े गए"
+    },
+    "customer_updated": "ग्राहक सफलतापूर्वक अपडेट किया गया",
+    "customer_deleted": "ग्राहक हटा दिया गया",
+    "create_campaign": "अभियान बनाएँ",
+    "campaign_name": "अभियान का नाम",
+    "select_template": "टेम्पलेट चुनें",
+    "customer_segment": "ग्राहक खंड",
+    "all_customers": "सभी ग्राहक",
+    "select_product": "उत्पाद चुनें",
+    "product_name": "उत्पाद का नाम",
+    "product_amount": "राशि",
+    "schedule_campaign": "अभियान शेड्यूल करें",
+    "send_now": "अब भेजें",
+    "preview_message": "संदेश पूर्वावलोकन",
+    "campaign_sent": {
+      "one": "{{count}} अभियान सफलतापूर्वक भेजा गया",
+      "other": "{{count}} अभियान सफलतापूर्वक भेजे गए"
+    },
+    "send_payment": "भुगतान लिंक भेजें",
+    "payment_amount": "भुगतान राशि",
+    "order_id": "आदेश ID",
+    "items": "आइटम",
+    "generate_payment_link": "भुगतान लिंक जनरेट करें",
+    "payment_link_sent": "भुगतान लिंक सफलतापूर्वक भेजा गया",
+    "payment_completed": "भुगतान सफलतापूर्वक पूरा हुआ",
+    "payment_failed": "भुगतान विफल रहा",
+    "payment_list": "भुगतान लिंक सूची",
+    "bulk_payment_upload": "थोक भुगतान अपलोड",
+    "total_customers": {
+      "one": "कुल {{count}} ग्राहक",
+      "other": "कुल {{count}} ग्राहक"
+    },
+    "total_revenue": "कुल राजस्व",
+    "payment_success_rate": "भुगतान सफलता दर",
+    "message_delivery_rate": "संदेश वितरण दर",
+    "customer_engagement": "ग्राहक सहभागिता",
+    "export_data": "डेटा निर्यात करें",
+    "select_date_range": "तारीख सीमा चुनें",
+    "today": "आज",
+    "this_week": "इस सप्ताह",
+    "this_month": "इस महीने",
+    "dashboard": "डैशबोर्ड",
+    "quick_actions": "त्वरित कार्रवाइयाँ",
+    "recent_activity": "हाल की गतिविधि",
+    "customers_added": {
+      "one": "{{count}} ग्राहक जोड़ा गया",
+      "other": "{{count}} ग्राहक जोड़े गए"
+    },
+    "payments_received": {
+      "one": "{{count}} भुगतान प्राप्त हुआ",
+      "other": "{{count}} भुगतान प्राप्त हुए"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} अभियान भेजा गया",
+      "other": "{{count}} अभियान भेजे गए"
+    },
+    "business_profile": "व्यवसाय प्रोफ़ाइल",
+    "business_name": "व्यवसाय का नाम",
+    "business_phone": "व्यवसाय फोन",
+    "payment_config": "भुगतान कॉन्फ़िगरेशन",
+    "upi_id": "UPI ID",
+    "save_settings": "सेटिंग्स सहेजें",
+    "data_management": "डेटा प्रबंधन",
+    "clear_data": "डेटा साफ़ करें",
+    "pwa_settings": "PWA सेटिंग्स",
+    "install_app": "ऐप इंस्टॉल करें",
+    "receipt_template": {
+      "greeting": "हाय {{1}},",
+      "message": "आदेश {{2}} के लिए ₹{{3}} का भुगतान रसीद। धन्यवाद!"
+    },
+    "order_status_template": {
+      "greeting": "हाय {{1}},",
+      "message": "आपका आदेश {{2}} {{3}} है। कुल: ₹{{4}}",
+      "success": "भुगतान सफल",
+      "failed": "भुगतान विफल"
+    },
+    "error_customer_exists": "ग्राहक पहले से मौजूद है",
+    "error_invalid_phone": "अमान्य फोन नंबर",
+    "error_campaign_failed": "अभियान वितरण विफल रहा",
+    "error_payment_failed": "भुगतान लिंक भेजने में विफल",
+    "error_no_customer": "ग्राहक नहीं मिला",
+    "home": "होम",
+    "customers": "ग्राहक",
+    "campaigns": "अभियान",
+    "payments": "भुगतान",
+    "analytics": "विश्लेषण",
+    "settings": "सेटिंग्स"
+  },
+  "auth": {
+    "title": "व्हाट्सएप से कनेक्ट करें",
+    "prompt": "क्या आप हेलोशॉप तक पहुंचने के लिए व्हाट्सएप का उपयोग करना चाहेंगे?",
+    "error": "व्हाट्सएप से कनेक्ट करने में विफल। कृपया पुनः प्रयास करें।",
+    "qr_instructions": "व्हाट्सएप बिजनेस खाता सेट करने के लिए इस QR कोड को स्कैन करें।",
+    "qr_alt": "व्हाट्सएप बिजनेस सेटअप QR कोड",
+    "setup_link": "व्हाट्सएप बिजनेस खाता सेट करें",
+    "confirm": "कनेक्ट करें",
+    "cancel": "रद्द करें",
+    "retry": "पुनः प्रयास करें"
+  },
+  "search": {
+    "placeholder": "ग्राहकों, ऑर्डरों की खोज करें..."
+  },
+  "status": {
+    "online": "ऑनलाइन",
+    "offline": "ऑफलाइन"
+  },
+  "voice": {
+    "prompt": "क्या आप हेलोशॉप तक पहुंचने के लिए व्हाट्सएप का उपयोग करना चाहेंगे?",
+    "error": "वॉयस कमांड पहचाना नहीं गया",
+    "confirm": "हाँ, कनेक्ट करें",
+    "cancel": "रद्द करें"
+  }
+}

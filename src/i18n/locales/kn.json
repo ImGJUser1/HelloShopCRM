@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "ಸ್ವಾಗತ",
+    "app_name": "ಹಲೋಶಾಪ್ CRM",
+    "save": "ಉಳಿಸಿ",
+    "cancel": "ರದ್ದುಗೊಳಿಸಿ",
+    "submit": "ಸಲ್ಲಿಸಿ",
+    "edit": "ಸಂಪಾದಿಸಿ",
+    "delete": "ಅಳಿಸಿ",
+    "search": "ಹುಡುಕಿ",
+    "back": "ಹಿಂದೆ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "error": "ಏನೋ ತಪ್ಪಾಗಿದೆ",
+    "success": "ಯಶಸ್ಸು",
+    "no_data": "ಡೇಟಾ ಇಲ್ಲ",
+    "confirm": "ದೃಢೀಕರಿಸಿ",
+    "language": "ಭಾಷೆ",
+    "select_language": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "add_customer": "ಗ್ರಾಹಕರನ್ನು ಸೇರಿಸಿ",
+    "customer_name": "ಗ್ರಾಹಕರ ಹೆಸರು",
+    "customer_phone": "ದೂರವಾಣಿ ಸಂಖ್ಯೆ",
+    "customer_tags": "ಟ್ಯಾಗ್‌ಗಳು",
+    "customer_list": "ಗ್ರಾಹಕರ ಪಟ್ಟಿ",
+    "filter_customers": "ಗ್ರಾಹಕರನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ",
+    "search_customers": "ಗ್ರಾಹಕರನ್ನು ಹುಡುಕಿ",
+    "bulk_actions": "ಬೃಹತ್ ಕ್ರಿಯೆಗಳು",
+    "import_csv": "CSV ಆಮದು",
+    "customer_added": {
+      "one": "{{count}} ಗ್ರಾಹಕರನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ",
+      "other": "{{count}} ಗ್ರಾಹಕರನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ"
+    },
+    "customer_updated": "ಗ್ರಾಹಕರನ್ನು ಯಶಸ್ವಿಯಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ",
+    "customer_deleted": "ಗ್ರಾಹಕರನ್ನು ಅಳಿಸಲಾಗಿದೆ",
+    "create_campaign": "ಪ್ರಚಾರವನ್ನು ರಚಿಸಿ",
+    "campaign_name": "ಪ್ರಚಾರದ ಹೆಸರು",
+    "select_template": "ಟೆಂಪ್ಲೇಟ್ ಆಯ್ಕೆಮಾಡಿ",
+    "customer_segment": "ಗ್ರಾಹಕರ ವಿಭಾಗ",
+    "all_customers": "ಎಲ್ಲಾ ಗ್ರಾಹಕರು",
+    "select_product": "ಉತ್ಪನ್ನವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "product_name": "ಉತ್ಪನ್ನದ ಹೆಸರು",
+    "product_amount": "ಮೊತ್ತ",
+    "schedule_campaign": "ಪ್ರಚಾರವನ್ನು ವೇಳಾಪಟ್ಟಿಗೆ ಸೇರಿಸಿ",
+    "send_now": "ಈಗ ಕಳುಹಿಸಿ",
+    "preview_message": "ಸಂದೇಶದ ಮುನ್ನೋಟ",
+    "campaign_sent": {
+      "one": "{{count}} ಪ್ರಚಾರವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ",
+      "other": "{{count}} ಪ್ರಚಾರಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ"
+    },
+    "send_payment": "ಪಾವತಿ ಲಿಂಕ್ ಕಳುಹಿಸಿ",
+    "payment_amount": "ಪಾವತಿ ಮೊತ್ತ",
+    "order_id": "ಆರ್ಡರ್ ಐಡಿ",
+    "items": "ಐಟಂಗಳು",
+    "generate_payment_link": "ಪಾವತಿ ಲಿಂಕ್ ರಚಿಸಿ",
+    "payment_link_sent": "ಪಾವತಿ ಲಿಂಕ್ ಯಶಸ್ವಿಯಾಗಿ ಕಳುಹಿಸಲಾಗಿದೆ",
+    "payment_completed": "ಪಾವತಿ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
+    "payment_failed": "ಪಾವತಿ ವಿಫಲವಾಗಿದೆ",
+    "payment_list": "ಪಾವತಿ ಲಿಂಕ್‌ಗಳ ಪಟ್ಟಿ",
+    "bulk_payment_upload": "ಬೃಹತ್ ಪಾವತಿ ಅಪ್‌ಲೋಡ್",
+    "total_customers": {
+      "one": "ಒಟ್ಟು {{count}} ಗ್ರಾಹಕ",
+      "other": "ಒಟ್ಟು {{count}} ಗ್ರಾಹಕರು"
+    },
+    "total_revenue": "ಒಟ್ಟು ಆದಾಯ",
+    "payment_success_rate": "ಪಾವತಿ ಯಶಸ್ಸಿನ ದರ",
+    "message_delivery_rate": "ಸಂದೇಶ ವಿತರಣೆ ದರ",
+    "customer_engagement": "ಗ್ರಾಹಕರ ಒಡನಾಟ",
+    "export_data": "ಡೇಟಾವನ್ನು ರಫ್ತು ಮಾಡಿ",
+    "select_date_range": "ದಿನಾಂಕ ಶ್ರೇಣಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "today": "ಇಂದು",
+    "this_week": "ಈ ವಾರ",
+    "this_month": "ಈ ತಿಂಗಳು",
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "quick_actions": "ತ್ವರಿತ ಕ್ರಿಯೆಗಳು",
+    "recent_activity": "ಇತ್ತೀಚಿನ ಚಟುವಟಿಕೆ",
+    "customers_added": {
+      "one": "{{count}} ಗ್ರಾಹಕ ಸೇರಿಸಲಾಗಿದೆ",
+      "other": "{{count}} ಗ್ರಾಹಕರು ಸೇರಿಸಲಾಗಿದೆ"
+    },
+    "payments_received": {
+      "one": "{{count}} ಪಾವತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+      "other": "{{count}} ಪಾವತಿಗಳು ಸ್ವೀಕರಿಸಲಾಗಿವೆ"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} ಪ್ರಚಾರ ಕಳುಹಿಸಲಾಗಿದೆ",
+      "other": "{{count}} ಪ್ರಚಾರಗಳು ಕಳುಹಿಸಲಾಗಿವೆ"
+    },
+    "business_profile": "ವ್ಯಾಪಾರ ಪ್ರೊಫೈಲ್",
+    "business_name": "ವ್ಯಾಪಾರದ ಹೆಸರು",
+    "business_phone": "ವ್ಯಾಪಾರದ ದೂರವಾಣಿ",
+    "payment_config": "ಪಾವತಿ ಸಂರಚನೆ",
+    "upi_id": "UPI ಐಡಿ",
+    "save_settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ",
+    "data_management": "ಡೇಟಾ ನಿರ್ವಹಣೆ",
+    "clear_data": "ಡೇಟಾವನ್ನು ತೆರವುಗೊಳಿಸಿ",
+    "pwa_settings": "PWA ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "install_app": "ಆಪ್ ಅನ್ನು ಸ್ಥಾಪಿಸಿ",
+    "receipt_template": {
+      "greeting": "ಹಾಯ್ {{1}},",
+      "message": "ಆರ್ಡರ್ {{2}} ಗೆ ₹{{3}} ಪಾವತಿಯ ರಸೀದು. ಧನ್ಯವಾದಗಳು!"
+    },
+    "order_status_template": {
+      "greeting": "ಹಾಯ್ {{1}},",
+      "message": "ನಿಮ್ಮ ಆರ್ಡರ್ {{2}} {{3}} ಆಗಿದೆ. ಒಟ್ಟು: ₹{{4}}",
+      "success": "ಪಾವತಿ ಯಶಸ್ವಿಯಾಗಿದೆ",
+      "failed": "ಪಾವತಿ ವಿಫಲವಾಗಿದೆ"
+    },
+    "error_customer_exists": "ಗ್ರಾಹಕ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದ್ದಾರೆ",
+    "error_invalid_phone": "ಅಮಾನ್ಯ ದೂರವಾಣಿ ಸಂಖ್ಯೆ",
+    "error_campaign_failed": "ಪ್ರಚಾರ ವಿತರಣೆ ವಿಫಲವಾಗಿದೆ",
+    "error_payment_failed": "ಪಾವತಿ ಲಿಂಕ್ ಕಳುಹಿಸುವಿಕೆ ವಿಫಲವಾಗಿದೆ",
+    "error_no_customer": "ಗ್ರಾಹಕ ಕಂಡುಬಂದಿಲ್ಲ",
+    "home": "ಮುಖಪುಟ",
+    "customers": "ಗ್ರಾಹಕರು",
+    "campaigns": "ಪ್ರಚಾರಗಳು",
+    "payments": "ಪಾವತಿಗಳು",
+    "analytics": "ವಿಶ್ಲೇಷಣೆ",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "auth": {
+    "title": "ವಾಟ್ಸಾಪ್‌ನೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಿ",
+    "prompt": "ಹಲೋಶಾಪ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು ವಾಟ್ಸಾಪ್ ಬಳಸಲು ಬಯಸುವಿರಾ?",
+    "error": "ವಾಟ್ಸಾಪ್‌ನೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "qr_instructions": "ವಾಟ್ಸಾಪ್ ಬಿಜಿನೆಸ್ ಖಾತೆಯನ್ನು ಸೆಟಪ್ ಮಾಡಲು ಈ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ.",
+    "qr_alt": "ವಾಟ್ಸಾಪ್ ಬಿಜಿನೆಸ್ ಸೆಟಪ್ QR ಕೋಡ್",
+    "setup_link": "ವಾಟ್ಸಾಪ್ ಬಿಜಿನೆಸ್ ಖಾತೆಯನ್ನು ಸೆಟಪ್ ಮಾಡಿ",
+    "confirm": "ಸಂಪರ್ಕಿಸಿ",
+    "cancel": "ರದ್ದುಗೊಳಿಸಿ",
+    "retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "search": {
+    "placeholder": "ಗ್ರಾಹಕರು, ಆರ್ಡರ್‌ಗಳನ್ನು ಹುಡುಕಿ..."
+  },
+  "status": {
+    "online": "ಆನ್‌ಲೈನ್",
+    "offline": "ಆಫ್‌ಲೈನ್"
+  },
+  "voice": {
+    "prompt": "ಹಲೋಶಾಪ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು ವಾಟ್ಸಾಪ್ ಬಳಸಲು ಬಯಸುವಿರಾ?",
+    "error": "ಧ್ವನಿ ಆದೇಶವನ್ನು ಗುರುತಿಸಲಾಗಿಲ್ಲ",
+    "confirm": "ಹೌದು, ಸಂಪರ್ಕಿಸಿ",
+    "cancel": "ರದ್ದುಗೊಳಿಸಿ"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "مرحبًا",
+    "app_name": "هيلوشوب CRM",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "submit": "إرسال",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "search": "بحث",
+    "back": "رجوع",
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ ما",
+    "success": "نجاح",
+    "no_data": "لا توجد بيانات",
+    "confirm": "تأكيد",
+    "language": "اللغة",
+    "select_language": "اختر اللغة",
+    "add_customer": "إضافة عميل",
+    "customer_name": "اسم العميل",
+    "customer_phone": "رقم الهاتف",
+    "customer_tags": "الوسوم",
+    "customer_list": "قائمة العملاء",
+    "filter_customers": "تصفية العملاء",
+    "search_customers": "البحث عن العملاء",
+    "bulk_actions": "إجراءات جماعية",
+    "import_csv": "استيراد CSV",
+    "customer_added": {
+      "one": "تمت إضافة {{count}} عميل بنجاح",
+      "other": "تمت إضافة {{count}} عملاء بنجاح"
+    },
+    "customer_updated": "تم تحديث العميل بنجاح",
+    "customer_deleted": "تم حذف العميل",
+    "create_campaign": "إنشاء حملة",
+    "campaign_name": "اسم الحملة",
+    "select_template": "اختر القالب",
+    "customer_segment": "فئة العملاء",
+    "all_customers": "جميع العملاء",
+    "select_product": "اختر المنتج",
+    "product_name": "اسم المنتج",
+    "product_amount": "المبلغ",
+    "schedule_campaign": "جدولة الحملة",
+    "send_now": "إرسال الآن",
+    "preview_message": "معاينة الرسالة",
+    "campaign_sent": {
+      "one": "تم إرسال {{count}} حملة بنجاح",
+      "other": "تم إرسال {{count}} حملات بنجاح"
+    },
+    "send_payment": "إرسال رابط الدفع",
+    "payment_amount": "مبلغ الدفع",
+    "order_id": "معرف الطلب",
+    "items": "العناصر",
+    "generate_payment_link": "إنشاء رابط دفع",
+    "payment_link_sent": "تم إرسال رابط الدفع بنجاح",
+    "payment_completed": "تم إكمال الدفع بنجاح",
+    "payment_failed": "فشل الدفع",
+    "payment_list": "قائمة روابط الدفع",
+    "bulk_payment_upload": "تحميل دفعات جماعية",
+    "total_customers": {
+      "one": "إجمالي {{count}} عميل",
+      "other": "إجمالي {{count}} عملاء"
+    },
+    "total_revenue": "إجمالي الإيرادات",
+    "payment_success_rate": "معدل نجاح الدفع",
+    "message_delivery_rate": "معدل تسليم الرسائل",
+    "customer_engagement": "تفاعل العملاء",
+    "export_data": "تصدير البيانات",
+    "select_date_range": "اختر نطاق التاريخ",
+    "today": "اليوم",
+    "this_week": "هذا الأسبوع",
+    "this_month": "هذا الشهر",
+    "dashboard": "لوحة التحكم",
+    "quick_actions": "إجراءات سريعة",
+    "recent_activity": "النشاط الأخير",
+    "customers_added": {
+      "one": "تمت إضافة {{count}} عميل",
+      "other": "تمت إضافة {{count}} عملاء"
+    },
+    "payments_received": {
+      "one": "تم استلام {{count}} دفعة",
+      "other": "تم استلام {{count}} دفعات"
+    },
+    "campaigns_sent": {
+      "one": "تم إرسال {{count}} حملة",
+      "other": "تم إرسال {{count}} حملات"
+    },
+    "business_profile": "الملف التجاري",
+    "business_name": "اسم الشركة",
+    "business_phone": "هاتف الشركة",
+    "payment_config": "إعدادات الدفع",
+    "upi_id": "معرف UPI",
+    "save_settings": "حفظ الإعدادات",
+    "data_management": "إدارة البيانات",
+    "clear_data": "مسح البيانات",
+    "pwa_settings": "إعدادات PWA",
+    "install_app": "تثبيت التطبيق",
+    "receipt_template": {
+      "greeting": "مرحبًا {{1}}،",
+      "message": "إيصال دفع بقيمة ₹{{3}} لطلب {{2}}. شكرًا!"
+    },
+    "order_status_template": {
+      "greeting": "مرحبًا {{1}}،",
+      "message": "طلبك {{2}} هو {{3}}. الإجمالي: ₹{{4}}",
+      "success": "الدفع ناجح",
+      "failed": "فشل الدفع"
+    },
+    "error_customer_exists": "العميل موجود بالفعل",
+    "error_invalid_phone": "رقم هاتف غير صالح",
+    "error_campaign_failed": "فشل تسليم الحملة",
+    "error_payment_failed": "فشل إرسال رابط الدفع",
+    "error_no_customer": "لم يتم العثور على العميل",
+    "home": "الرئيسية",
+    "customers": "العملاء",
+    "campaigns": "الحملات",
+    "payments": "المدفوعات",
+    "analytics": "التحليلات",
+    "settings": "الإعدادات"
+  },
+  "auth": {
+    "title": "الاتصال بواتساب",
+    "prompt": "هل ترغب في استخدام واتساب للوصول إلى هيلوشوب؟",
+    "error": "فشل الاتصال بواتساب. يرجى المحاولة مرة أخرى.",
+    "qr_instructions": "امسح رمز QR هذا لإعداد حساب واتساب للأعمال.",
+    "qr_alt": "رمز QR لإعداد واتساب للأعمال",
+    "setup_link": "إعداد حساب واتساب للأعمال",
+    "confirm": "الاتصال",
+    "cancel": "إلغاء",
+    "retry": "حاول مرة أخرى"
+  },
+  "search": {
+    "placeholder": "البحث عن العملاء، الطلبات..."
+  },
+  "status": {
+    "online": "متصل",
+    "offline": "غير متصل"
+  },
+  "voice": {
+    "prompt": "هل ترغب في استخدام واتساب للوصول إلى هيلوشوب؟",
+    "error": "لم يتم التعرف على الأمر الصوتي",
+    "confirm": "نعم، اتصل",
+    "cancel": "إلغاء"
+  }
+}

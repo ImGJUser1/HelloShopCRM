@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name"> HelloShopCRM</string>
+    <string name="title_activity_main"> HelloShopCRM</string>
+    <string name="package_name">com.Helloshop.com</string>
+    <string name="custom_url_scheme">com.Helloshop.com</string>
+</resources>

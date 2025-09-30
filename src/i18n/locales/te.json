@@ -1,0 +1,143 @@
+{
+  "common": {
+    "welcome": "స్వాగతం",
+    "app_name": "హలోషాప్ CRM",
+    "save": "భద్రపరచు",
+    "cancel": "రద్దు చేయి",
+    "submit": "సమర్పించు",
+    "edit": "సవరించు",
+    "delete": "తొలగించు",
+    "search": "వెతుకు",
+    "back": "వెనక్కి",
+    "loading": "లోడ్ అవుతోంది...",
+    "error": "ఏదో తప్పు జరిగింది",
+    "success": "విజయవంతం",
+    "no_data": "డేటా లేదు",
+    "confirm": "నిర్ధారించు",
+    "language": "భాష",
+    "select_language": "భాష ఎంచుకోండి",
+    "add_customer": "కస్టమర్‌ను జోడించు",
+    "customer_name": "కస్టమర్ పేరు",
+    "customer_phone": "ఫోన్ నంబర్",
+    "customer_tags": "ట్యాగ్‌లు",
+    "customer_list": "కస్టమర్ జాబితా",
+    "filter_customers": "కస్టమర్‌లను ఫిల్టర్ చేయి",
+    "search_customers": "కస్టమర్‌లను వెతుకు",
+    "bulk_actions": "బల్క్ చర్యలు",
+    "import_csv": "CSV దిగుమతి",
+    "customer_added": {
+      "one": "{{count}} కస్టమర్ విజయవంతంగా జోడించబడింది",
+      "other": "{{count}} కస్టమర్‌లు విజయవంతంగా జోడించబడ్డారు"
+    },
+    "customer_updated": "కస్టమర్ విజయవంతంగా నవీకరించబడింది",
+    "customer_deleted": "కస్టమర్ తొలగించబడింది",
+    "create_campaign": "క్యాంపెయిన్ సృష్టించు",
+    "campaign_name": "క్యాంపెయిన్ పేరు",
+    "select_template": "టెంప్లేట్ ఎంచుకోండి",
+    "customer_segment": "కస్టమర్ విభాగం",
+    "all_customers": "అన్ని కస్టమర్‌లు",
+    "select_product": "ఉత్పత్తి ఎంచుకోండి",
+    "product_name": "ఉత్పత్తి పేరు",
+    "product_amount": "మొత్తం",
+    "schedule_campaign": "క్యాంపెయిన్ షెడ్యూల్",
+    "send_now": "ఇప్పుడు పంపు",
+    "preview_message": "సందేశం పరిదృశ్యం",
+    "campaign_sent": {
+      "one": "{{count}} క్యాంపెయిన్ విజయవంతంగా పంపబడింది",
+      "other": "{{count}} క్యాంపెయిన్‌లు విజయవంతంగా పంపబడ్డాయి"
+    },
+    "send_payment": "చెల్లింపు లింక్ పంపు",
+    "payment_amount": "చెల్లింపు మొత్తం",
+    "order_id": "ఆర్డర్ ID",
+    "items": "ఐటెమ్‌లు",
+    "generate_payment_link": "చెల్లింపు లింక్ రూపొందించు",
+    "payment_link_sent": "చెల్లింపు లింక్ విజయవంతంగా పంపబడింది",
+    "payment_completed": "చెల్లింపు విజయవంతంగా పూర్తయింది",
+    "payment_failed": "చెల్లింపు విఫలమైంది",
+    "payment_list": "చెల్లింపు లింక్‌ల జాబితా",
+    "bulk_payment_upload": "బల్క్ చెల్లింపు అప్‌లోడ్",
+    "total_customers": {
+      "one": "మొత్తం {{count}} కస్టమర్",
+      "other": "మొత్తం {{count}} కస్టమర్‌లు"
+    },
+    "total_revenue": "మొత్తం ఆదాయం",
+    "payment_success_rate": "చెల్లింపు విజయ రేటు",
+    "message_delivery_rate": "సందేశం డెలివరీ రేటు",
+    "customer_engagement": "కస్టమర్ నిశ్చితార్థం",
+    "export_data": "డేటాను ఎగుమతి చేయి",
+    "select_date_range": "తేదీ పరిధి ఎంచుకోండి",
+    "today": "ఈ రోజు",
+    "this_week": "ఈ వారం",
+    "this_month": "ఈ నెల",
+    "dashboard": "డాష్‌బోర్డ్",
+    "quick_actions": "త్వరిత చర్యలు",
+    "recent_activity": "ఇటీవలి కార్యకలాపం",
+    "customers_added": {
+      "one": "{{count}} కస్టమర్ జోడించబడ్డారు",
+      "other": "{{count}} కస్టమర్‌లు జోడించబడ్డారు"
+    },
+    "payments_received": {
+      "one": "{{count}} చెల్లింపు స్వీకరించబడింది",
+      "other": "{{count}} చెల్లింపులు స్వీకరించబడ్డాయి"
+    },
+    "campaigns_sent": {
+      "one": "{{count}} క్యాంపెయిన్ పంపబడింది",
+      "other": "{{count}} క్యాంపెయిన్‌లు పంపబడ్డాయి"
+    },
+    "business_profile": "వ్యాపార ప్రొఫైల్",
+    "business_name": "వ్యాపార పేరు",
+    "business_phone": "వ్యాపార ఫోన్",
+    "payment_config": "చెల్లింపు కాన్ఫిగరేషన్",
+    "upi_id": "UPI ID",
+    "save_settings": "సెట్టింగ్‌లను భద్రపరచు",
+    "data_management": "డేటా నిర్వహణ",
+    "clear_data": "డేటాను తొలగించు",
+    "pwa_settings": "PWA సెట్టింగ్‌లు",
+    "install_app": "యాప్‌ను ఇన్‌స్టాల్ చేయి",
+    "receipt_template": {
+      "greeting": "హాయ్ {{1}},",
+      "message": "మీ ఆర్డర్ {{2}} కోసం ₹{{3}} చెల్లింపు రసీదు. ధన్యవాదాలు!"
+    },
+    "order_status_template": {
+      "greeting": "హాయ్ {{1}},",
+      "message": "మీ ఆర్డర్ {{2}} {{3}}. మొత్తం: ₹{{4}}",
+      "success": "చెల్లింపు విజయవంతం",
+      "failed": "చెల్లింపు విఫలమైంది"
+    },
+    "error_customer_exists": "కస్టమర్ ఇప్పటికే ఉన్నారు",
+    "error_invalid_phone": "చెల్లని ఫోన్ నంబర్",
+    "error_campaign_failed": "క్యాంపెయిన్ బట్వాడా విఫలమైంది",
+    "error_payment_failed": "చెల్లింపు లింక్ పంపడం విఫలమైంది",
+    "error_no_customer": "కస్టమర్ కనుగొనబడలేదు",
+    "home": "హోమ్",
+    "customers": "కస్టమర్‌లు",
+    "campaigns": "క్యాంపెయిన్‌లు",
+    "payments": "చెల్లింపులు",
+    "analytics": "విశ్లేషణలు",
+    "settings": "సెట్టింగ్‌లు"
+  },
+  "auth": {
+    "title": "వాట్సాప్‌తో కనెక్ట్ చేయండి",
+    "prompt": "హలోషాప్‌ను యాక్సెస్ చేయడానికి వాట్సాప్‌ను ఉపయోగించాలనుకుంటున్నారా?",
+    "error": "వాట్సాప్‌తో కనెక్ట్ కావడంలో విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి.",
+    "qr_instructions": "వాట్సాప్ బిజినెస్ ఖాతాను సెటప్ చేయడానికి ఈ QR కోడ్‌ను స్కాన్ చేయండి.",
+    "qr_alt": "వాట్సాప్ బిజినెస్ సెటప్ QR కోడ్",
+    "setup_link": "వాట్సాప్ బిజినెస్ ఖాతాను సెటప్ చేయండి",
+    "confirm": "కనెక్ట్ చేయండి",
+    "cancel": "రద్దు చేయి",
+    "retry": "మళ్లీ ప్రయత్నించండి"
+  },
+  "search": {
+    "placeholder": "కస్టమర్‌లు, ఆర్డర్‌లను వెతకండి..."
+  },
+  "status": {
+    "online": "ఆన్‌లైన్",
+    "offline": "ఆఫ్‌లైన్"
+  },
+  "voice": {
+    "prompt": "హలోషాప్‌ను యాక్సెస్ చేయడానికి వాట్సాప్‌ను ఉపయోగించాలనుకుంటున్నారా?",
+    "error": "వాయిస్ ఆదేశం గుర్త పట్టలేదు",
+    "confirm": "అవును, కనెక్ట్ చేయండి",
+    "cancel": "రద్దు చేయండి"
+  }
+}
