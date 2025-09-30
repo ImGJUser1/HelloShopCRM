@@ -1,4 +1,6 @@
-﻿# Keep node_modules ignored
+
+# Keep node_modules ignored
+#funding.yaml
 node_modules
 npm-debug.log*
 yarn-debug.log*
