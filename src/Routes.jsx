@@ -15,6 +15,8 @@ import TaskManagement from './pages/task-management';
 import LeadManagement from './pages/lead-management';
 import UserManagement from './pages/user-management';
 import QuotationCreation from './pages/quotation-creation';
+import POCreation from './pages/po-creation';
+
 import NotFound from "pages/NotFound";
 
 const AppRoutes = () => (
@@ -23,6 +25,7 @@ const AppRoutes = () => (
     <Routes>
       <Route path="/" element={<AnalyticsDashboard />} />
       <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/po-creation" element={<POCreation />} />
       <Route path="/customer-management" element={<CustomerManagement />} />
       <Route path="/campaign-creation" element={<CampaignCreation />} />
       <Route path="/payment-links" element={<PaymentLinksPage />} />

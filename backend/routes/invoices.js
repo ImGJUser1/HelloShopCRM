@@ -5,6 +5,7 @@ const QRCode = require('qrcode');
 const router = express.Router();
 const dbReceipts = new PouchDB('receipts');
 const dbCustomers = new PouchDB('customers');
+const db = require('../utils');
 
 const validateRequest = validations => async (req, res, next) => {
   await Promise.all(validations.map(v => v.run(req)));
@@ -12,6 +13,25 @@ const validateRequest = validations => async (req, res, next) => {
   if (!errors.isEmpty()) return res.status(400).json({ errors: errors.array() });
   next();
 };
+
+router.post('/po-templates', (req, res) => {
+  const { name, data, locked } = req.body;
+  const id = Date.now().toString();
+  db.put('po-templates', id, { name, data: JSON.stringify(data), locked, timestamp: new Date().toISOString() });
+  res.json({ success: true, id });
+});
+
+// Load template
+router.get('/po-templates/:id', (req, res) => {
+  const template = db.get('po-templates', req.params.id);
+  if (template) {
+    res.json(template);
+  } else {
+    res.status(404).json({ error: 'Template not found' });
+  }
+});
+
+
 
 router.post('/create', validateRequest([
   body('customerId').isString().notEmpty(),
