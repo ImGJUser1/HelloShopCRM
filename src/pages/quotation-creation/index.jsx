@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { evaluate } from 'mathjs';
@@ -21,6 +21,7 @@ const QuotationCreation = () => {
   const [items, setItems] = useState([{ name: '', qty: 1, priceExpr: '0' }]);
   const [date, setDate] = useState('2025-09-05');
   const [isBill, setIsBill] = useState(false);
+  const [isPO, setIsPO] = useState(false);
   const [includePaymentLink, setIncludePaymentLink] = useState(false);
   const [uploadedFile, setUploadedFile] = useState(null);
   const [filePreviewUrl, setFilePreviewUrl] = useState(null);
@@ -219,6 +220,65 @@ const QuotationCreation = () => {
     document.body.removeChild(textArea);
   };
 
+  const handleCreatePO = () => {
+    if (!validateInputs()) return;
+    
+    const processedItems = items.map(({ name, qty, priceExpr }) => ({
+      name,
+      qty,
+      price: evaluate(priceExpr),
+    }));
+    
+    // Navigate to PO creation page with prefilled data
+    navigate('/po-creation', { 
+      state: { 
+        prefill: { 
+          items: processedItems, 
+          customer: useNewCustomer ? newCustomer : { id: customerId }, 
+          date, 
+          notes,
+          customText,
+          businessProfile
+        } 
+      } 
+    });
+  };
+
+  // Handle document type selection - Auto redirect to PO creation
+  useEffect(() => {
+    if (isPO) {
+      // Immediately redirect to PO creation page when PO is selected
+      const processedItems = items.map(({ name, qty, priceExpr }) => {
+        try {
+          return {
+            name: name || '',
+            qty: qty || 1,
+            price: evaluate(priceExpr) || 0,
+          };
+        } catch {
+          return {
+            name: name || '',
+            qty: qty || 1,
+            price: 0,
+          };
+        }
+      });
+      
+      navigate('/po-creation', { 
+        state: { 
+          prefill: { 
+            items: processedItems, 
+            customer: useNewCustomer ? newCustomer : { id: customerId || '' }, 
+            date, 
+            notes,
+            customText,
+            businessProfile
+          } 
+        } 
+      });
+    }
+  }, [isPO]);
+
   return (
     <div className="min-h-screen bg-background">
       <style>
@@ -243,16 +303,20 @@ const QuotationCreation = () => {
       <NavigationBreadcrumb />
       <div className="pt-14 pb-20 lg:pl-60">
         <div className="max-w-4xl mx-auto p-4">
-          <h1 className="text-3xl font-bold mb-6">{isBill ? 'Create Bill' : 'Create Quotation'}</h1>
+          <h1 className="text-3xl font-bold mb-6">
+            {isPO ? 'Create Purchase Order' : isBill ? 'Create Bill' : 'Create Quotation'}
+          </h1>
 
           <div className="mb-4 flex items-center gap-6">
             <label>
               <input
                 type="radio"
                 name="docType"
-                checked={!isBill}
+                value="quotation"
+                checked={!isBill && !isPO}
                 onChange={() => {
                   setIsBill(false);
+                  setIsPO(false);
                   setIncludePaymentLink(false);
                   setHtmlPreview('');
                   setError('');
@@ -264,18 +328,36 @@ const QuotationCreation = () => {
               <input
                 type="radio"
                 name="docType"
+                value="bill"
                 checked={isBill}
                 onChange={() => {
                   setIsBill(true);
+                  setIsPO(false);
                   setHtmlPreview('');
                   setError('');
                 }}
               />
               {' '}Bill
             </label>
+            <label>
+              <input
+                type="radio"
+                name="docType"
+                value="po"
+                checked={isPO}
+                onChange={() => {
+                  setIsBill(false);
+                  setIsPO(true);
+                  setIncludePaymentLink(false);
+                  setHtmlPreview('');
+                  setError('');
+                }}
+              />
+              {' '}Purchase Order
+            </label>
           </div>
 
-          {isBill && (
+          {!isPO && isBill && (
             <div className="mb-4">
               <label className="inline-flex items-center">
                 <input
@@ -288,7 +370,9 @@ const QuotationCreation = () => {
             </div>
           )}
 
-          <label className="inline-flex items-center mb-4">
+          {!isPO && (
+            <>
+              <label className="inline-flex items-center mb-4">
             <input
               type="checkbox"
               checked={useNewCustomer}
@@ -440,6 +524,8 @@ const QuotationCreation = () => {
           <Button className="bg-green-500 hover:bg-green-600 text-white" loading={loading} onClick={generateDocument}>
             {isBill ? 'Generate Bill' : 'Generate Quotation'}
           </Button>
+            </>
+          )}
 
           {(items.length > 0 && (useNewCustomer ? newCustomer.name : customerId)) && (
             <div className="mt-6 p-6 bg-white rounded shadow max-w-2xl mx-auto printable">
@@ -578,6 +664,13 @@ const QuotationCreation = () => {
                 }}
               >
                 Copy as Text
+              </Button>
+              <Button 
+                className="bg-blue-500 hover:bg-blue-600 text-white" 
+                onClick={handleCreatePO}
+                disabled={loading || totalPrice === 0}
+              >
+                Create PO
               </Button>
             </div>
           )}
